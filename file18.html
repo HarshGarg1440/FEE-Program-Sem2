@@ -1,0 +1,14 @@
+<html>
+    <body>
+        <button id="btn">Click Me</button>
+        <script>
+            const btn=documnetgetElementById("btn");
+            btn.addEventListener("click",function(){
+                console.log(this);
+            });
+            btn.addEventListener("click",()=>{
+                console.log(this);
+            });
+        </script>
+    </body>
+</html>

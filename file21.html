@@ -1,0 +1,13 @@
+<hmtl>
+    <body>
+        <input type="text"id="name"placeholder="Enter name">
+        <button onclick="display()">Submit</button>
+        <p id="output"></p>
+        <script>
+            const display=()=>{
+                let name=document.getElementById("name").value;
+                document.getElementById('output'),innerText='welcome,$(name)';
+            };
+        </script>
+    </body>
+</hmtl>
